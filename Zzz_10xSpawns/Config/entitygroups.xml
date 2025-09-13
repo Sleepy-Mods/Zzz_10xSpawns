@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configs>
+
+	<!-- Make forest wildlife denser: more rabbits, chickens; keep some 'none' to avoid overcapping -->
+	<set xpath="/entitygroups/entitygroup[@name='WildGameForest']"> 
+animalRabbit, 50
+animalChicken, 50
+none, 60
+	</set>
+
+	<!-- Night forest: more deer -->
+	<set xpath="/entitygroups/entitygroup[@name='WildGameForestNight']">
+animalDoe, 50
+animalStag, 50
+none, 70
+	</set>
+
+	<!-- Enemy forest animals: slight increase -->
+	<set xpath="/entitygroups/entitygroup[@name='EnemyAnimalsForest']">
+animalSnake, 20
+animalBoar, 20
+none, 80
+	</set>
+
+	<csv xpath="/entitygroups/entitygroup[@name='ZombiesDesert']/text()" delim="\n" op="remove">
+		zombiePlagueSpitter
+	</csv>
+	<csv xpath="/entitygroups/entitygroup[@name='ZombiesDesert']/text()" delim="\n" op="add">
+		zombiePlagueSpitter, 0.03571
+	</csv>
+
+	<csv xpath="/entitygroups/entitygroup[@name='ZombiesDesertNight']/text()" delim="\n" op="remove">
+		zombiePlagueSpitter
+		zombiePlagueSpitterFeral, .1
+	</csv>
+	<csv xpath="/entitygroups/entitygroup[@name='ZombiesDesertNight']/text()" delim="\n" op="add">
+		zombiePlagueSpitter, 0.03356
+		zombiePlagueSpitterFeral, 0.03356
+	</csv>
+
+	<csv xpath="/entitygroups/entitygroup[@name='ZombiesSnow']/text()" delim="\n" op="remove">
+		zombieFrostclaw
+	</csv>
+	<csv xpath="/entitygroups/entitygroup[@name='ZombiesSnow']/text()" delim="\n" op="add">
+		zombieFrostclaw, 0.03571
+	</csv>
+
+	<csv xpath="/entitygroups/entitygroup[@name='ZombiesSnowNight']/text()" delim="\n" op="remove">
+		zombieFrostclaw
+		zombieFrostclawFeral, .1
+	</csv>
+	<csv xpath="/entitygroups/entitygroup[@name='ZombiesSnowNight']/text()" delim="\n" op="add">
+		zombieFrostclaw, 0.03356
+		zombieFrostclawFeral, 0.03356
+	</csv>
+
+</configs>
+
+

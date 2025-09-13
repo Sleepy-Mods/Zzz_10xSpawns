@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configs>
+
+	<!-- Set zombie-related biome spawns to 64 per spawn row and reduce respawn delay. -->
+	<!-- Pine Forest: Zombies max -->
+	<set xpath="/spawning/biome[@name='pine_forest']/spawn[@id='dz01']/@maxcount">255</set>
+	<set xpath="/spawning/biome[@name='pine_forest']/spawn[@id='nz01']/@maxcount">255</set>
+	<set xpath="/spawning/biome[@name='pine_forest']/spawn[@id='dz02']/@maxcount">255</set>
+	<set xpath="/spawning/biome[@name='pine_forest']/spawn[@id='nz02']/@maxcount">255</set>
+	<set xpath="/spawning/biome[@name='pine_forest']/spawn[@id='dz03']/@maxcount">255</set>
+	<set xpath="/spawning/biome[@name='pine_forest']/spawn[@id='nz03']/@maxcount">255</set>
+	<set xpath="/spawning/biome[@name='pine_forest']/spawn[contains(@entitygroup,'Zombies')]/@respawndelay">0.02</set>
+	<set xpath="/spawning/biome[@name='pine_forest']/spawn[contains(@entitygroup,'Zombies') and @time='Day']/@respawndelay">0.01</set>
+	<set xpath="/spawning/biome[@name='pine_forest']/spawn[contains(@entitygroup,'Zombies') and @time='Night']/@respawndelay">0.005</set>
+
+	<!-- Burnt Forest: Zombies max -->
+	<set xpath="/spawning/biome[@name='burnt_forest']/spawn[@id='dz01']/@maxcount">255</set>
+	<set xpath="/spawning/biome[@name='burnt_forest']/spawn[@id='nz04']/@maxcount">255</set>
+	<set xpath="/spawning/biome[@name='burnt_forest']/spawn[@id='dz04']/@maxcount">255</set>
+	<set xpath="/spawning/biome[@name='burnt_forest']/spawn[@id='nz01']/@maxcount">255</set>
+	<set xpath="/spawning/biome[@name='burnt_forest']/spawn[@id='dz02']/@maxcount">255</set>
+	<set xpath="/spawning/biome[@name='burnt_forest']/spawn[@id='nz02']/@maxcount">255</set>
+	<set xpath="/spawning/biome[@name='burnt_forest']/spawn[@id='dz03']/@maxcount">255</set>
+	<set xpath="/spawning/biome[@name='burnt_forest']/spawn[@id='nz03']/@maxcount">255</set>
+	<set xpath="/spawning/biome[@name='burnt_forest']/spawn[contains(@entitygroup,'Zombies')]/@respawndelay">0.05</set>
+
+	<!-- Desert: Zombies max -->
+	<set xpath="/spawning/biome[@name='desert']/spawn[@id='dz01']/@maxcount">255</set>
+	<set xpath="/spawning/biome[@name='desert']/spawn[@id='nz04']/@maxcount">255</set>
+	<set xpath="/spawning/biome[@name='desert']/spawn[@id='dz04']/@maxcount">255</set>
+	<set xpath="/spawning/biome[@name='desert']/spawn[@id='nz01']/@maxcount">255</set>
+	<set xpath="/spawning/biome[@name='desert']/spawn[@id='dz02']/@maxcount">255</set>
+	<set xpath="/spawning/biome[@name='desert']/spawn[@id='nz02']/@maxcount">255</set>
+	<set xpath="/spawning/biome[@name='desert']/spawn[@id='dz03']/@maxcount">255</set>
+	<set xpath="/spawning/biome[@name='desert']/spawn[@id='nz03']/@maxcount">255</set>
+	<set xpath="/spawning/biome[@name='desert']/spawn[contains(@entitygroup,'Zombies')]/@respawndelay">0.05</set>
+
+	<!-- Snow: Zombies max -->
+	<set xpath="/spawning/biome[@name='snow']/spawn[@id='dz01']/@maxcount">255</set>
+	<set xpath="/spawning/biome[@name='snow']/spawn[@id='nz04']/@maxcount">255</set>
+	<set xpath="/spawning/biome[@name='snow']/spawn[@id='dz04']/@maxcount">255</set>
+	<set xpath="/spawning/biome[@name='snow']/spawn[@id='nz01']/@maxcount">255</set>
+	<set xpath="/spawning/biome[@name='snow']/spawn[@id='dz02']/@maxcount">255</set>
+	<set xpath="/spawning/biome[@name='snow']/spawn[@id='nz02']/@maxcount">255</set>
+	<set xpath="/spawning/biome[@name='snow']/spawn[@id='dz03']/@maxcount">255</set>
+	<set xpath="/spawning/biome[@name='snow']/spawn[@id='nz03']/@maxcount">255</set>
+	<set xpath="/spawning/biome[@name='snow']/spawn[contains(@entitygroup,'Zombies')]/@respawndelay">0.05</set>
+
+	<!-- Wasteland: Zombies max -->
+	<set xpath="/spawning/biome[@name='wasteland']/spawn[@id='dz01']/@maxcount">255</set>
+	<set xpath="/spawning/biome[@name='wasteland']/spawn[@id='dz04']/@maxcount">255</set>
+	<set xpath="/spawning/biome[@name='wasteland']/spawn[@id='nz01']/@maxcount">255</set>
+	<set xpath="/spawning/biome[@name='wasteland']/spawn[@id='dz02']/@maxcount">255</set>
+	<set xpath="/spawning/biome[@name='wasteland']/spawn[@id='nz02']/@maxcount">255</set>
+	<set xpath="/spawning/biome[@name='wasteland']/spawn[@id='dz03']/@maxcount">255</set>
+	<set xpath="/spawning/biome[@name='wasteland']/spawn[@id='nz03']/@maxcount">255</set>
+	<set xpath="/spawning/biome[@name='wasteland']/spawn[contains(@entitygroup,'Zombies')]/@respawndelay">0.05</set>
+
+	<!-- Friendly wildlife max in pine forest -->
+	<set xpath="/spawning/biome[@name='pine_forest']/spawn[@id='aa01']/@maxcount">255</set>
+	<set xpath="/spawning/biome[@name='pine_forest']/spawn[@id='na01']/@maxcount">255</set>
+	<set xpath="/spawning/biome[@name='burnt_forest']/spawn[@id='aa01']/@maxcount">500</set>
+	<set xpath="/spawning/biome[@name='burnt_forest']/spawn[@id='na01']/@maxcount">500</set>
+	<set xpath="/spawning/biome[@name='desert']/spawn[@id='aa01']/@maxcount">100</set>
+	<set xpath="/spawning/biome[@name='snow']/spawn[@id='aa01']/@maxcount">100</set>
+	<set xpath="/spawning/biome[@name='snow']/spawn[@id='na01']/@maxcount">100</set>
+	<set xpath="/spawning/biome[@name='wasteland']/spawn[@id='na01']/@maxcount">100</set>
+
+	<!-- No entityspawner edits: keep this file strictly biome patches -->
+
+</configs>
+
+

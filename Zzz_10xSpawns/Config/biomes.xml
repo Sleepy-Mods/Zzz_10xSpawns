@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configs>
+
+	<!-- Boost bird nests across all biomes (reduced) -->
+	<set xpath="/worldgeneration//decoration[@type='block' and @blockname='cntBirdnest']/@prob">.35</set>
+
+	<!-- Boost tree stumps across all biomes (reduced) -->
+	<set xpath="/worldgeneration//decoration[@type='block' and @blockname='treeStump']/@prob">.3</set>
+
+	<!-- Overgrown look: strongly increase shrubs (keep high) -->
+	<set xpath="/worldgeneration//decoration[@type='block' and @blockname='plantShrub']/@prob">.6</set>
+	<set xpath="/worldgeneration//decoration[@type='block' and @blockname='plantShrubDead']/@prob">.6</set>
+	<set xpath="/worldgeneration//decoration[@type='block' and @blockname='plantShrubSnow']/@prob">.6</set>
+	<set xpath="/worldgeneration//decoration[@type='block' and @blockname='treeDesertShrub']/@prob">.6</set>
+
+	<!-- Boost grasses globally to add variety alongside shrubs -->
+	<set xpath="/worldgeneration//decoration[@type='block' and @blockname='treeTallGrassDiagonal']/@prob">.85</set>
+	<set xpath="/worldgeneration//decoration[@type='block' and @blockname='treeShortGrass']/@prob">.85</set>
+
+	<!-- Raise key wild plants to ~0.5 globally for variety -->
+	<set xpath="/worldgeneration//decoration[@type='block' and @blockname='plantedCotton3Harvest']/@prob">.5</set>
+	<set xpath="/worldgeneration//decoration[@type='block' and @blockname='plantedGoldenrod3Harvest']/@prob">.5</set>
+	<set xpath="/worldgeneration//decoration[@type='block' and @blockname='plantedChrysanthemum3Harvest']/@prob">.5</set>
+	<!-- Blueberry vs Snowberry: support both names; game will ignore non-existent ones -->
+	<set xpath="/worldgeneration//decoration[@type='block' and @blockname='plantedBlueberry3Harvest']/@prob">.5</set>
+	<set xpath="/worldgeneration//decoration[@type='block' and @blockname='plantedSnowberry3Harvest']/@prob">.5</set>
+
+	<!-- Surface rocks/boulders (reduced) -->
+	<set xpath="/worldgeneration//decoration[@type='block' and @blockname='rock01']/@prob">.25</set>
+	<set xpath="/worldgeneration//decoration[@type='block' and @blockname='rock02']/@prob">.15</set>
+	<set xpath="/worldgeneration//decoration[@type='block' and @blockname='rock05']/@prob">.15</set>
+	<set xpath="/worldgeneration//decoration[@type='block' and @blockname='rock06']/@prob">.15</set>
+	<set xpath="/worldgeneration//decoration[@type='block' and @blockname='rock07']/@prob">.15</set>
+	<set xpath="/worldgeneration//decoration[@type='block' and @blockname='resourceRock01']/@prob">.05</set>
+	<set xpath="/worldgeneration//decoration[@type='block' and @blockname='resourceRock02']/@prob">.05</set>
+
+	<!-- PINE FOREST: make it extremely overgrown (corrected path includes /biomes/) -->
+	<set xpath="/worldgeneration/biomes/biome[@name='pine_forest']//decoration[@type='block' and @blockname='cntBirdnest']/@prob">.35</set>
+	<set xpath="/worldgeneration/biomes/biome[@name='pine_forest']//decoration[@type='block' and @blockname='treeStump']/@prob">.3</set>
+	<set xpath="/worldgeneration/biomes/biome[@name='pine_forest']//decoration[@type='block' and @blockname='plantShrub']/@prob">.6</set>
+	<set xpath="/worldgeneration/biomes/biome[@name='pine_forest']//decoration[@type='block' and @blockname='treeTallGrassDiagonal']/@prob">.95</set>
+	<set xpath="/worldgeneration/biomes/biome[@name='pine_forest']//decoration[@type='block' and @blockname='treeShortGrass']/@prob">.95</set>
+	<!-- Pine forest: also ensure key plants are high within this biome -->
+	<set xpath="/worldgeneration/biomes/biome[@name='pine_forest']//decoration[@type='block' and @blockname='plantedCotton3Harvest']/@prob">.5</set>
+	<set xpath="/worldgeneration/biomes/biome[@name='pine_forest']//decoration[@type='block' and @blockname='plantedGoldenrod3Harvest']/@prob">.5</set>
+	<set xpath="/worldgeneration/biomes/biome[@name='pine_forest']//decoration[@type='block' and @blockname='plantedChrysanthemum3Harvest']/@prob">.5</set>
+	<!-- If plantedBlueberry3Harvest is missing in a given version, add it with a low default prob first, then set -->
+	<append xpath="/worldgeneration/biomes/biome[@name='pine_forest']//decorations">
+		<decoration type="block" blockname="plantedBlueberry3Harvest" prob=".05"/>
+	</append>
+	<set xpath="/worldgeneration/biomes/biome[@name='pine_forest']//decoration[@type='block' and @blockname='plantedBlueberry3Harvest']/@prob">.1</set>
+
+	<!-- Slightly increase presence of small trees for variety -->
+	<set xpath="/worldgeneration/biomes/biome[@name='pine_forest']//decoration[@type='block' and @blockname='treeAzalea']/@prob">.05</set>
+	<set xpath="/worldgeneration/biomes/biome[@name='pine_forest']//decoration[@type='block' and @blockname='treeJuniper4m']/@prob">.05</set>
+	<set xpath="/worldgeneration/biomes/biome[@name='pine_forest']//decoration[@type='block' and @blockname='treeDeadTree01']/@prob">.06</set>
+	<set xpath="/worldgeneration/biomes/biome[@name='pine_forest']//decoration[@type='block' and @blockname='treeDeadPineLeaf']/@prob">.08</set>
+	<set xpath="/worldgeneration/biomes/biome[@name='pine_forest']//decoration[@type='block' and @blockname='cntForestRandomLootHelper']/@prob">.01</set>
+	<set xpath="/worldgeneration/biomes/biome[@name='pine_forest']//decoration[@type='block' and @blockname='plantedSnowberry3Harvest']/@prob">.5</set>
+	<set xpath="/worldgeneration/biomes/biome[@name='pine_forest']//decoration[@type='block' and @blockname='rock01']/@prob">.25</set>
+	<set xpath="/worldgeneration/biomes/biome[@name='pine_forest']//decoration[@type='block' and @blockname='rock02']/@prob">.03</set>
+	<set xpath="/worldgeneration/biomes/biome[@name='pine_forest']//decoration[@type='block' and @blockname='resourceRock01']/@prob">.02</set>
+	<set xpath="/worldgeneration/biomes/biome[@name='pine_forest']//decoration[@type='block' and @blockname='resourceRock02']/@prob">.02</set>
+	<!-- crops/herbs in pine forest sub-biomes -->
+	<set xpath="/worldgeneration/biomes/biome[@name='pine_forest']//decoration[@type='block' and starts-with(@blockname,'planted')]/@prob">.2</set>
+	<!-- increase variety of trees -->
+	<set xpath="/worldgeneration/biomes/biome[@name='pine_forest']//decoration[@type='block' and starts-with(@blockname,'tree') and not(contains(@blockname,'Grass'))]/@prob">.02</set>
+
+</configs>
+
+

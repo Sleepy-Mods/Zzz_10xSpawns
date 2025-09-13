@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configs>
+
+    <!-- Ensure honey drop exists on both stump blocks without assuming existing drop nodes -->
+    <append xpath="/blocks/block[@name='treeStumpPOI']">
+        <drop event="Destroy" name="foodHoney" count="2" prob="1"/>
+    </append>
+
+    <append xpath="/blocks/block[@name='treeStump']">
+        <drop event="Destroy" name="foodHoney" count="2" prob="1"/>
+    </append>
+
+</configs>
