@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configs>
+    <!-- Jackpot testing: 1-in-2 chance to add 20x extra rolls to key containers -->
+    <!-- Change value="1" to value="1" with min_max="0,1000" for 1-in-1000 later -->
+
+    <!-- Freezers/Fridges/Coolers in stores -->
+    <append xpath="/lootcontainers/lootcontainer[@name='refrigerator' or @name='refrigerator_retro' or @name='refrigerator_steel' or @name='cooler' or @name='beerCooler' or @name='coolerMedical']">
+        <item group="groupRefrigerator" count="20,20">
+            <requirement class="RandomRoll" seed_type="Random" min_max="0,1000" operation="LTE" value="1"/>
+        </item>
+    </append>
+
+    <!-- Medical cabinets -->
+    <append xpath="/lootcontainers/lootcontainer[@name='medicineCabinet']">
+        <item group="groupMedicineCabinet" count="20,20">
+            <requirement class="RandomRoll" seed_type="Random" min_max="0,1000" operation="LTE" value="1"/>
+        </item>
+    </append>
+
+    <!-- Gun lockers / weapon bags / gun safes / small wall safes -->
+    <append xpath="/lootcontainers/lootcontainer[@name='weaponsBagSmall']">
+        <item group="groupSmallWeaponBag" count="20,20">
+            <requirement class="RandomRoll" seed_type="Random" min_max="0,1000" operation="LTE" value="1"/>
+        </item>
+    </append>
+    <append xpath="/lootcontainers/lootcontainer[@name='weaponsBagLarge']">
+        <item group="groupLargeWeaponBag" count="20,20">
+            <requirement class="RandomRoll" seed_type="Random" min_max="0,1000" operation="LTE" value="1"/>
+        </item>
+    </append>
+    <append xpath="/lootcontainers/lootcontainer[@name='gunSafe']">
+        <item group="groupGunSafeSecure" count="20,20">
+            <requirement class="RandomRoll" seed_type="Random" min_max="0,1000" operation="LTE" value="1"/>
+        </item>
+    </append>
+    <append xpath="/lootcontainers/lootcontainer[@name='smallSafes']">
+        <item group="groupSmallSafeLoot" count="20,20">
+            <requirement class="RandomRoll" seed_type="Random" min_max="0,1000" operation="LTE" value="1"/>
+        </item>
+    </append>
+
+    <!-- All vehicles -->
+    <append xpath="/lootcontainers/lootcontainer[@name='cars']">
+        <item group="groupCars" count="20,20">
+            <requirement class="RandomRoll" seed_type="Random" min_max="0,1000" operation="LTE" value="1"/>
+        </item>
+    </append>
+
+    <!-- Wall/ATM/cash/economy -->
+    <append xpath="/lootcontainers/lootcontainer[@name='atmLoot']">
+        <item name="oldCash" count="6000,12000">
+            <requirement class="RandomRoll" seed_type="Random" min_max="0,1000" operation="LTE" value="1"/>
+        </item>
+    </append>
+    <append xpath="/lootcontainers/lootcontainer[@name='cashRegister']">
+        <item name="oldCash" count="100,1200">
+            <requirement class="RandomRoll" seed_type="Random" min_max="0,1000" operation="LTE" value="1"/>
+        </item>
+        <item name="casinoCoin" count="20,1200">
+            <requirement class="RandomRoll" seed_type="Random" min_max="0,1000" operation="LTE" value="1"/>
+        </item>
+    </append>
+
+    <!-- Military boxes / munitions -->
+    <append xpath="/lootcontainers/lootcontainer[@name='militaryFootlocker' or @name='militaryGoods' or @name='munitions']">
+        <item group="groupMilitaryFootlocker" count="20,20">
+            <requirement class="RandomRoll" seed_type="Random" min_max="0,1000" operation="LTE" value="1"/>
+        </item>
+    </append>
+
+    <!-- Gas pumps -->
+    <append xpath="/lootcontainers/lootcontainer[@name='gasPump']">
+        <item name="ammoGasCan" count="200,1000">
+            <requirement class="RandomRoll" seed_type="Random" min_max="0,1000" operation="LTE" value="1"/>
+        </item>
+    </append>
+
+    <!-- Any kind of safe / reinforced chests -->
+    <append xpath="/lootcontainers/lootcontainer[@name='reinforcedChestT1' or @name='reinforcedChestT2' or @name='reinforcedChestT3' or @name='hardenedChestT4' or @name='hardenedChestT5']">
+        <item group="groupReinforcedChestT1" count="20,20">
+            <requirement class="RandomRoll" seed_type="Random" min_max="0,1000" operation="LTE" value="1"/>
+        </item>
+    </append>
+
+    <!-- Fruit/produce stands (Shamway) -->
+    <append xpath="/lootcontainers/lootcontainer[@name='shamwayProduce']">
+        <item group="groupShamwayProduce" count="20,20">
+            <requirement class="RandomRoll" seed_type="Random" min_max="0,2" operation="LTE" value="1"/>
+        </item>
+    </append>
+    <!-- Global: double loot rolls for common counts -->
+    <set xpath="/lootcontainers/lootcontainer[@count='1']/@count">2</set>
+    <set xpath="/lootcontainers/lootcontainer[@count='2']/@count">4</set>
+    <set xpath="/lootcontainers/lootcontainer[@count='3']/@count">6</set>
+    <!-- Boost canned food in common food/trash containers -->
+
+    <!-- Kitchen cupboards and sinks -->
+    <append xpath="/lootcontainers/lootcontainer[@name='cupboard']">
+        <item group="cannedfood" count="2,4"/>
+        <item name="drinkJarBoiledWater" count="1,3"/>
+        <item name="drinkJarRiverWater" count="1,2"/>
+    </append>
+    <append xpath="/lootcontainers/lootcontainer[@name='sinks']">
+        <item group="cannedfood" count="1,3"/>
+        <item name="drinkJarBoiledWater" count="1,2"/>
+        <item name="drinkJarRiverWater" count="1,2"/>
+    </append>
+
+    <!-- Trash piles, rolling bins, general garbage shelves, utility carts, dumpsters -->
+    <append xpath="/lootcontainers/lootcontainer[@name='garbage']">
+        <item group="cannedfood" count="1,3"/>
+        <item name="drinkJarRiverWater" count="1,2"/>
+    </append>
+    <append xpath="/lootcontainers/lootcontainer[@name='trashShelves']">
+        <item group="cannedfood" count="1,3"/>
+        <item name="drinkJarRiverWater" count="1,2"/>
+    </append>
+    <append xpath="/lootcontainers/lootcontainer[@name='utilityCart']">
+        <item group="cannedfood" count="1,3"/>
+        <item name="drinkJarRiverWater" count="1,2"/>
+    </append>
+    <append xpath="/lootcontainers/lootcontainer[@name='dumpster']">
+        <item group="groupDumpsterFood" count="1,2"/>
+        <item name="drinkJarRiverWater" count="1,2"/>
+    </append>
+
+    <!-- Coolers (food/drink) -->
+    <append xpath="/lootcontainers/lootcontainer[@name='cooler']">
+        <item group="cannedfood" count="1,3"/>
+        <item name="drinkJarBoiledWater" count="1,3"/>
+        <item name="drinkJarRiverWater" count="1,2"/>
+    </append>
+
+    <!-- Outdoor/soft containers: backpacks, duffles, luggage -->
+    <append xpath="/lootcontainers/lootcontainer[@name='cntBackpack']">
+        <item group="cannedfood" count="1,2"/>
+        <item name="drinkJarBoiledWater" count="1,2"/>
+    </append>
+    <append xpath="/lootcontainers/lootcontainer[@name='luggage']">
+        <item group="cannedfood" count="1,2"/>
+        <item name="drinkJarBoiledWater" count="1,2"/>
+    </append>
+
+    <!-- Food piles of all sizes -->
+    <append xpath="/lootcontainers/lootcontainer[@name='foodPileSmall']">
+        <item group="cannedfood" count="1,2"/>
+        <item name="drinkJarRiverWater" count="1,2"/>
+    </append>
+    <append xpath="/lootcontainers/lootcontainer[@name='foodPileMed']">
+        <item group="cannedfood" count="2,3"/>
+        <item name="drinkJarRiverWater" count="1,2"/>
+    </append>
+    <append xpath="/lootcontainers/lootcontainer[@name='foodPileLarge']">
+        <item group="cannedfood" count="3,4"/>
+        <item name="drinkJarRiverWater" count="1,2"/>
+    </append>
+</configs>
+
+

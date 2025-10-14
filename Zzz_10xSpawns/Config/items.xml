@@ -1,37 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <configs>
 
-<!-- Disabled to silence warnings: raw <item> nodes under <configs> are not valid patch ops -->
-<!--
-<append xpath="/items">
-<item name="foodHoney">
-	<property name="Tags" value="food,medical,medicalSkill,fitness,farmerFoodBonus"/>
-	<property name="HoldType" value="3"/>
-	<property name="DisplayType" value="foodCureInfection"/>
-	<property name="Meshfile" value="@:Other/Items/Food/masonJarBeerPrefab.prefab"/>
-	<property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
-	<property name="Material" value="Morganic"/>
-	<property name="EconomicValue" value="80"/>
-	<property name="Stacknumber" value="10"/>
-	<property name="Group" value="Science,CFChemicals,Medical,TCMedical"/>
-	<property name="SoundPickup" value="jars_grab"/>
-	<property name="SoundPlace" value="jars_place"/>
-	<property class="Action0">
-		<property name="Class" value="Eat"/>
-		<property name="Delay" value="2.0"/>
-		<property name="Sound_start" value="player_drinking"/>
-	</property>
-	<effect_group tiered="false" name="Food Tier 0">
-		<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="8"/>
-		<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="3"/>
-		<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthFarmer" operation="set" value="3">
-			<requirement name="HasBuff" buff="buffFarmerSetBonus"/></triggered_effect>
-		<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
-		<display_value name="dCureInfection" value=".05"/>
-		<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$buffInfectionAddCurePerc" operation="add" value="5"/>
-		<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffInfectionAddCure"/>
-	</effect_group>
-</item>
-</append>
--->
+	<!-- Double stack sizes for common values; leaves non-stackable (1) unchanged -->
+	<set xpath="/items/item/property[@name='Stacknumber' and @value='5']/@value">10</set>
+	<set xpath="/items/item/property[@name='Stacknumber' and @value='10']/@value">20</set>
+	<set xpath="/items/item/property[@name='Stacknumber' and @value='15']/@value">30</set>
+	<set xpath="/items/item/property[@name='Stacknumber' and @value='20']/@value">40</set>
+	<set xpath="/items/item/property[@name='Stacknumber' and @value='25']/@value">50</set>
+	<set xpath="/items/item/property[@name='Stacknumber' and @value='50']/@value">100</set>
+	<set xpath="/items/item/property[@name='Stacknumber' and @value='75']/@value">150</set>
+	<set xpath="/items/item/property[@name='Stacknumber' and @value='100']/@value">200</set>
+	<set xpath="/items/item/property[@name='Stacknumber' and @value='125']/@value">250</set>
+	<set xpath="/items/item/property[@name='Stacknumber' and @value='150']/@value">300</set>
+	<set xpath="/items/item/property[@name='Stacknumber' and @value='300']/@value">600</set>
+	<set xpath="/items/item/property[@name='Stacknumber' and @value='500']/@value">1000</set>
+	<set xpath="/items/item/property[@name='Stacknumber' and @value='600']/@value">1200</set>
+	<set xpath="/items/item/property[@name='Stacknumber' and @value='1000']/@value">2000</set>
+	<set xpath="/items/item/property[@name='Stacknumber' and @value='10000']/@value">20000</set>
+	<set xpath="/items/item/property[@name='Stacknumber' and @value='12000']/@value">24000</set>
+	<!-- Additional: common resource/feather stacks -->
+	<set xpath="/items/item/property[@name='Stacknumber' and @value='6000']/@value">12000</set>
+	<set xpath="/items/item/property[@name='Stacknumber' and @value='3000']/@value">6000</set>
+	<set xpath="/items/item/property[@name='Stacknumber' and @value='250']/@value">500</set>
+	<set xpath="/items/item/property[@name='Stacknumber' and @value='200']/@value">400</set>
+
 </configs>

@@ -1,0 +1,1 @@
+this mod doesn't need the server config tool i think and if it does we should change it so it maxs them out at 500

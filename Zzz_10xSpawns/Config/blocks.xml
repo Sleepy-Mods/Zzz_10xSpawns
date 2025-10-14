@@ -10,4 +10,15 @@
         <drop event="Destroy" name="foodHoney" count="2" prob="1"/>
     </append>
 
+    <!-- Custom dire wolf corpse block: always drops fang + claw on harvest -->
+    <append xpath="/blocks">
+        <block name="goreBlockDireWolf">
+            <property name="Extends" value="goreBlockAnimal"/>
+            <drop event="Harvest" name="itemDireWolfFang" count="1" tag="allToolsHarvest"/>
+            <drop event="Harvest" name="itemDireWolfClaw" count="1" tag="allToolsHarvest"/>
+            <drop event="Harvest" name="itemDireWolfFang" count="1" tag="butcherHarvest"/>
+            <drop event="Harvest" name="itemDireWolfClaw" count="1" tag="butcherHarvest"/>
+        </block>
+    </append>
+
 </configs>
